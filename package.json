@@ -1,0 +1,11 @@
+{
+  "name": "world-athletics-marathon-rankings",
+  "version": "0.1.0",
+  "description": "Fetch marathon athlete rankings from World Athletics API",
+  "main": "main.js",
+  "dependencies": {
+    "apify": "^3.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "type": "module"
+}
